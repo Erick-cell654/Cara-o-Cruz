@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cara o cruz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="caja">
+        <h1>Cara o Cruz</h1>
+        <p class="saldo">Puntos: <span id="puntos">100</span></p>
+
+         <div id="moneda" class="moneda">?</div>
+
+    <div class="apuesta">
+      <label for="cantidad">Apuesta:</label>
+      <input type="number" id="cantidad" value="10" min="1">
+    </div>
+
+    <div class="botones">
+      <button id="btn-cara" class="btn">Cara</button>
+      <button id="btn-cruz" class="btn">Cruz</button>
+    </div>
+
+    <p id="mensaje" class="mensaje">Elige Cara o Cruz para empezar.</p>
+    <button id="btn-reiniciar" class="btn-secundario oculto">Reiniciar puntos</button>
+    </main>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

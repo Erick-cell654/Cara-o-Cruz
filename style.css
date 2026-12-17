@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #18181b;
+  color: #f4f4f5;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.caja {
+  background-color: #27272a;
+  padding: 2rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 360px;
+  text-align: center;
+}
+
+.saldo {
+  color: #facc15;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.moneda {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 1.5rem;
+  background-color: #eab308;
+  color: #422006;
+  border: 5px solid #ca8a04;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.3s;
+}
+
+.moneda.girar {
+  transform: rotateY(360deg);
+}
+
+.apuesta {
+  margin-bottom: 1.2rem;
+}
+
+.apuesta input {
+  width: 80px;
+  padding: 0.4rem;
+  border-radius: 6px;
+  border: none;
+  text-align: center;
+  margin-left: 0.4rem;
+}
+
+ .botones {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.btn {
+  flex: 1;
+  padding: 0.7rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #2563eb;
+}
+
+.mensaje {
+  min-height: 1.5rem;
+  color: #d4d4d8;
+}
+
+
+.btn-secundario {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #52525b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+
+.oculto {
+  display: none;
+}
